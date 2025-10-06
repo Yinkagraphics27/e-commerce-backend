@@ -22,7 +22,7 @@ app.get("/", (req, res) => {
     status: "ok",
     message: "Hello! this is the home endpoint of our backend",
     data: {
-      name: "e-commerce-backend data",
+      name: "e-commerce-backend data", 
       class: "Feb 2025 class",
       Effciency: "Beginner", 
     },
